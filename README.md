@@ -11,11 +11,15 @@ A Cursor plugin for the [NeoHive](https://neohive.ai) cognitive memory system. I
 
 From the Cursor app, install from the marketplace or point at this repository. See the [official Cursor plugin docs](https://cursor.com/docs/plugins) for the current install flow.
 
-For local development without publishing, symlink or copy this directory into `~/.cursor/plugins/local/`:
+To install it locally without the marketplace, clone this repository straight into Cursor's local plugins folder, then restart Cursor or run **Developer: Reload Window**:
 
 ```bash
-ln -s "$(pwd)" ~/.cursor/plugins/local/neohive
+git clone https://github.com/NeoHiveAI/NeoHiveCursor.git ~/.cursor/plugins/local/neohive
 ```
+
+If you linked it there before, run `rm ~/.cursor/plugins/local/neohive` first, or the clone fails with "already exists".
+
+On Cursor Enterprise, local plugins load only once an admin turns on [Allow Local Plugin Imports](https://cursor.com/docs/plugins#test-plugins-locally). Admins can also install plugins for every account through a [team marketplace](https://cursor.com/docs/plugins#team-marketplaces).
 
 ### 2. Run the guided setup
 
